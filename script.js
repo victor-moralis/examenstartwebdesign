@@ -4,3 +4,6 @@ $(".lichte").click(function(){
 $(".donker").click(function(){
     $(this).removeClass("w3-white").addClass("w3-gray");
 });
+$("ticket").click(function(){
+    $(this).removeClass("w3-light-blue").addClass("w3-green")
+})
